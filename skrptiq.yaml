@@ -1,9 +1,9 @@
 # --- Identity ---
-id: "7f8f70d6-7d95-4388-bfaf-6f07f4accf26"
+id: "fd804a61-d563-499a-ab94-fb33ec183d90"
 name: "fetch-linear-tickets"
 display_name: "Ticket Fetch"
 description: "Retrieves sprint tickets from Linear via MCP — issues, statuses, assignees, and point values"
-version: "1.0.0"
+version: "1.0.1"
 engine: ">=0.1.0"
 author:
   name: "skrptiq"

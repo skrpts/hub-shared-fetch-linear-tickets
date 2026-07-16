@@ -18,7 +18,7 @@ Fetches all issues in a sprint cycle (or project) from Linear using the MCP serv
 ## What It Does
 
 1. **Search issues** — calls `linear_search_issues` with the team and cycle/sprint filter to retrieve all issues in the current sprint
-2. **Gather metadata** — for each issue: title, description, status (todo, in progress, done, cancelled), assignee, priority (urgent, high, medium, low, none), labels, and point estimate
+2. **Gather metadata** — for each issue: title, description, status (todo, in progress, done, canceled), assignee, priority (urgent, high, medium, low, none), labels, and point estimate
 3. **Include carry-overs** — identifies issues that were in the previous sprint but not completed, now carried into this one
 
 ## Inputs
